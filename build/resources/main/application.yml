@@ -1,0 +1,17 @@
+server:
+  port: 5000
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: gateway-proxy
+
+springdoc:
+  group-configs:
+    - group: v1
+      paths-to-match:
+        - /v1/**
+    - group: v2
+      paths-to-match:
+        - /v2/**
